@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>앵무 브리더 — 개인정보 처리방침</title>
+<style>
+  body { font-family: -apple-system, "Malgun Gothic", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h1 { font-size: 1.6em; border-bottom: 2px solid #eee; padding-bottom: 12px; }
+  h2 { font-size: 1.2em; margin-top: 32px; color: #2a7d4f; }
+  .meta { color: #777; font-size: 0.9em; }
+  ul { padding-left: 22px; }
+  .notice { background: #fff8e1; border: 1px solid #ffe082; padding: 12px 16px; border-radius: 8px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+
+<h1 id="korean">개인정보 처리방침</h1>
+<p class="meta"><strong>앱 이름:</strong> 앵무 브리더 (Parrot Breeder) — Android · iOS<br>
+<strong>최종 업데이트:</strong> 2026-11-30<br>
+<strong>문의:</strong> pkhg3339@gmail.com<br>
+<strong>English version:</strong> <a href="#english">jump to English ↓</a></p>
+
+<p>앵무 브리더(이하 "앱")는 이용자의 개인정보를 소중히 다룹니다. 본 방침은 앱이 어떤 정보를 어떤 목적으로 처리하는지 설명합니다. Android(Google Play)와 iOS(App Store) 앱에 함께 적용됩니다.</p>
+
+<h2>1. 게스트 플레이 (기본)</h2>
+<p>앱은 로그인 없이 게스트로 바로 플레이할 수 있습니다. 게스트 상태에서 게임 데이터(새, 알, 코인, 기록 등)는 이용자 기기 내부에만 저장되며 외부로 전송되지 않습니다. 단, 게스트 상태에서 결제한 경우 그 결제 기록(5항)은 기기에 보관되었다가, 이후 계정을 연결하면 해당 계정으로 함께 올라갑니다.</p>
+
+<h2>2. 계정 연결 (선택) — Google 또는 Apple</h2>
+<p>이용자가 직접 연결을 선택한 경우에만 로그인을 사용합니다. Android는 Google 로그인, iOS는 Google 로그인과 Apple로 로그인을 제공합니다.</p>
+<ul>
+  <li><strong>수집/사용 정보:</strong> 계정 식별자(uid), 이메일 주소, 표시 이름. Apple로 로그인에서는 이용자가 "나의 이메일 가리기"를 고르면 Apple이 만든 중계 이메일 주소를 받으며, 이름은 처음 로그인할 때 이용자가 제공한 경우에만 받습니다.</li>
+  <li><strong>목적:</strong> 클라우드 세이브 식별 및 기기 간 이어하기(Android ↔ iOS 포함).</li>
+  <li><strong>같은 이메일:</strong> Google과 Apple 계정의 이메일이 같으면 하나의 계정으로 연결되어 같은 새장을 사용합니다.</li>
+  <li><strong>처리 위탁:</strong> Google Firebase Authentication, Apple(Apple로 로그인).</li>
+</ul>
+
+<h2>3. 클라우드 세이브 (계정 연결 시)</h2>
+<p>계정을 연결하면 게임 세이브가 클라우드에 저장됩니다. 앱을 벗어날 때 자동으로 저장되며, 설정의 "지금 저장"으로 직접 저장할 수도 있습니다.</p>
+<ul>
+  <li><strong>저장 데이터:</strong> 게임 진행 데이터(새/알/코인/도감/기록 등)와 요약 정보(앱 버전, 저장 시각, 새 수, 알 수, 코인, 브리더 이름·레벨, 도감 수, 튜토리얼 단계, 기기 모델명).</li>
+  <li><strong>저장 위치:</strong> Google Cloud Firestore (이용자 본인 uid 문서).</li>
+  <li><strong>접근 권한:</strong> 본인 uid만 접근 가능(보안 규칙).</li>
+  <li><strong>민감정보 미수집:</strong> 연락처, 사진(프로필 사진은 기기 안에만 보관), 통화기록 등은 수집하지 않습니다.</li>
+</ul>
+
+<h2>4. 광고 (보상형, 선택)</h2>
+<p>앱은 이용자가 보상 버튼을 직접 누른 경우에만 보상형 광고를 표시합니다. 광고가 화면에 갑자기 뜨지 않습니다.</p>
+<ul>
+  <li><strong>광고 제공:</strong> Google AdMob.</li>
+  <li><strong>Android:</strong> 광고 ID(AD_ID)를 광고 표시 및 빈도 제한에 사용합니다.</li>
+  <li><strong>iOS:</strong> 광고를 처음 보려고 할 때 Apple의 "추적 허용" 창으로 묻습니다. 허용한 경우에만 광고 식별자(IDFA)가 맞춤 광고에 사용되며, 거절해도 광고와 보상은 그대로 이용할 수 있습니다(맞춤 아닌 광고). 이 선택은 iPhone 설정에서 언제든 바꿀 수 있습니다.</li>
+  <li><strong>유럽(EEA)·영국:</strong> 광고 전에 Google의 동의 창으로 동의 여부를 묻고, 앱 설정의 "광고 개인정보 설정"에서 언제든 바꿀 수 있습니다(iOS).</li>
+  <li><strong>AdMob이 처리할 수 있는 정보:</strong> 기기·광고 식별자, 대략적 위치(IP 기반), 광고 상호작용, 진단·성능 정보. 처리 방식은 Google 광고 정책을 따릅니다: <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></li>
+</ul>
+
+<h2>5. 앱 내 결제 (코인)</h2>
+<p>결제는 Google Play 또는 Apple App Store가 처리하며, 앱은 카드 번호 등 결제 수단 정보를 받지 않습니다.</p>
+<ul>
+  <li><strong>저장하는 결제 기록:</strong> 거래 식별자(구매 토큰 / 거래 ID), 상품 ID, 지급한 코인 수, 지급 시각, 계정 식별자(uid).</li>
+  <li><strong>목적:</strong> 코인 지급 확인, 중복 지급 방지, 환불된 결제의 코인 회수, 결제 분쟁 처리.</li>
+  <li><strong>저장 위치:</strong> Google Cloud Firestore (본인 uid 아래). 앱은 이 기록을 고치거나 지울 수 없습니다(환불 뒤 기록만 지워 회수를 피하는 것을 막기 위함).</li>
+  <li><strong>게스트 결제(Android):</strong> 로그인하지 않고 결제하면, 기기의 게임 데이터에 만든 무작위 값(개인을 알 수 없는 32자)을 Google Play 결제의 계정 표시로 함께 보냅니다. 그 결제가 환불되면 이 값으로 환불 사실만 기록해 두고, 앱이 다음에 켜질 때 그 결제로 받은 코인을 회수합니다. 이 값으로 이용자를 식별하지 않습니다.</li>
+</ul>
+
+<h2>6. 권한</h2>
+<ul>
+  <li><strong>Android:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>(클라우드 저장/광고 로드), <code>AD_ID</code>(보상형 광고), <code>SYSTEM_ALERT_WINDOW</code>(선택 — "폰 위에 같이 살기" 오버레이. 이용자가 직접 켤 때만 사용하며 다른 앱 화면을 읽거나 분석하지 않습니다), <code>POST_NOTIFICATIONS</code>(돌봄 알림·오버레이 동작 알림), <code>FOREGROUND_SERVICE</code> · <code>FOREGROUND_SERVICE_SPECIAL_USE</code>(오버레이), <code>RECEIVE_BOOT_COMPLETED</code>(폰을 다시 켰을 때 켜 두었던 오버레이·돌봄 알림을 되살림). 새장 배경화면(선택)은 이용자가 기기의 배경화면 선택 화면에서 직접 고를 때만 쓰며 별도 권한이 없습니다.</li>
+  <li><strong>iOS:</strong> 알림(알 부화·휴식 끝·배고픔 등 돌봄 알림, 기기 안에서 예약), 실시간 현황(잠금화면 부화 표시), 추적 허용(4항 — 광고를 볼 때만 묻습니다). 프로필 사진은 사진 보관함 권한 없이 이용자가 고른 한 장만 받아 기기 안에만 보관합니다.</li>
+</ul>
+
+<a id="delete"></a>
+<h2 id="delete-account">7. 계정 및 데이터 삭제 안내 (Account &amp; Data Deletion)</h2>
+<p><strong>앱:</strong> 앵무 브리더 (Parrot Breeder) · <strong>개발자 문의:</strong> pkhg3339@gmail.com</p>
+
+<p><strong>방법 1. 앱 안에서 직접 삭제(즉시, 별도 요청 불필요)</strong></p>
+<ul>
+  <li><strong>계정까지 완전히 삭제:</strong> 앱 → 설정 → 계정 → <strong>"계정 삭제"</strong>. 로그인한 방법(Google 또는 Apple)으로 한 번 더 본인 확인을 거친 뒤 클라우드 저장본과 계정이 즉시 삭제됩니다. Apple로 로그인한 계정은 삭제 전에 Apple 로그인 연결(토큰)도 해지합니다.</li>
+  <li><strong>진행만 초기화(계정은 유지):</strong> 앱 → 설정 → 계정 → "새장 새로 시작"(연동 계정) 또는 "새로 시작"(게스트).</li>
+  <li><strong>로컬 데이터:</strong> 앱을 기기에서 제거하면 기기에 저장된 모든 게임 데이터가 함께 삭제됩니다.</li>
+</ul>
+
+<p><strong>방법 2. 이메일로 삭제 요청</strong><br>
+아래 정보를 포함해 <a href="mailto:pkhg3339@gmail.com?subject=앵무브리더 계정 삭제 요청">pkhg3339@gmail.com</a> 으로 메일을 보내주세요.</p>
+<ol>
+  <li>제목에 "앵무브리더 계정 삭제 요청"을 적어주세요.</li>
+  <li>본문에 연동하신 계정의 이메일 주소(Google 또는 Apple)를 적어주세요.</li>
+  <li>요청 확인 후 <strong>영업일 기준 7일 이내</strong>에 해당 계정(uid)의 클라우드 데이터를 삭제하고 결과를 답장으로 알려드립니다.</li>
+</ol>
+
+<p><strong>삭제되는 데이터:</strong> 이메일 주소, 표시 이름, 사용자 식별자(uid), 클라우드에 저장된 게임 진행 데이터(새/알/코인/도감/기록 등) 전부.<br>
+<strong>보관되는 데이터:</strong> 5항의 <strong>결제 기록</strong>(거래 식별자, 상품 ID, 코인 수, 지급 시각, uid)은 계정을 삭제한 뒤에도 거래 기록으로 보관합니다. 환불·결제 분쟁 처리와 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 대금 결제 및 재화 공급 기록 보존(5년)을 위한 것이며, 그 밖의 용도로 쓰지 않고 보존 기간이 지나면 삭제합니다.<br>
+<strong>로컬(기기) 데이터:</strong> 클라우드 삭제와 별개로, 기기에 남은 로컬 데이터는 앱 제거 또는 위 "방법 1"로 즉시 삭제할 수 있습니다.</p>
+
+<hr style="border:none;border-top:1px solid #eee;margin:20px 0;">
+
+<p style="color:#777;font-size:0.92em;">
+<strong>English summary —</strong> App: Parrot Breeder (Android &amp; iOS). To delete your account and data: (1) In-app — Settings → Account → <strong>"Delete account"</strong> removes your cloud save and account immediately after you confirm it's you by signing in again with the method you used (Google or Apple); for Sign in with Apple, the Apple sign-in token is revoked too. "Start a new cage" (signed-in) or "Start fresh" (guest) only resets your progress and keeps the account. Uninstalling the app also removes all local data. (2) By email — send a request to pkhg3339@gmail.com with subject "Parrot Breeder account deletion request" and the account email you used (Google or Apple); we delete your cloud data within 7 business days and confirm by reply. Purchase records (transaction ID, product ID, coins granted, time, user ID) are kept after deletion as transaction records, for refunds, payment disputes and legally required record-keeping (5 years under Korean e-commerce law), and are deleted after that period.
+</p>
+
+<h2>8. 아동 관련</h2>
+<p>앱은 특정 연령대를 표적하지 않습니다. 광고는 보상형이며 이용자 선택 시에만 노출됩니다.</p>
+
+<h2>9. 제3자 처리자</h2>
+<ul>
+  <li>Google Firebase (Authentication, Firestore)</li>
+  <li>Google AdMob (보상형 광고), Google User Messaging Platform (광고 동의)</li>
+  <li>Google Play 결제 (Android), Apple App Store 결제 (iOS)</li>
+  <li>Apple (Apple로 로그인 — iOS)</li>
+</ul>
+
+<h2>10. 변경</h2>
+<p>본 방침은 변경될 수 있으며, 변경 시 앱 또는 스토어 페이지를 통해 안내합니다.</p>
+
+<h2>11. 문의</h2>
+<p>개인정보 관련 문의/삭제 요청: <a href="mailto:pkhg3339@gmail.com">pkhg3339@gmail.com</a></p>
+
+<hr style="border:none;border-top:3px double #ccc;margin:48px 0;">
+
+<h1 id="english">Privacy Policy (English)</h1>
+<p class="meta"><strong>App name:</strong> Parrot Breeder — Android · iOS<br>
+<strong>Last updated:</strong> 2026-11-30<br>
+<strong>Contact:</strong> pkhg3339@gmail.com<br>
+<strong>한국어:</strong> <a href="#korean">jump to Korean ↑</a></p>
+
+<p>Parrot Breeder (the "App") takes your privacy seriously. This policy explains what information the App processes and for what purpose. It applies to both the Android (Google Play) and iOS (App Store) apps.</p>
+
+<h2>1. Guest play (default)</h2>
+<p>You can start playing instantly as a guest, without signing in. While playing as a guest, game data (birds, eggs, coins, records, etc.) is stored only on your device and is not sent anywhere else. If you make a purchase as a guest, its purchase record (section 5) is kept on the device and uploaded to your account if you link one later.</p>
+
+<h2>2. Account linking (optional) — Google or Apple</h2>
+<p>Sign-in is used only if you explicitly choose to link an account. Android offers Google Sign-In; iOS offers Google Sign-In and Sign in with Apple.</p>
+<ul>
+  <li><strong>Information collected/used:</strong> account identifier (uid), email address, display name. With Sign in with Apple, if you choose "Hide My Email" we receive an Apple relay address, and we receive your name only if you provide it at your first sign-in.</li>
+  <li><strong>Purpose:</strong> identifying your cloud save and continuing your progress across devices (including between Android and iOS).</li>
+  <li><strong>Same email:</strong> if your Google and Apple accounts use the same email address, they are linked as one account and share the same cage.</li>
+  <li><strong>Processors:</strong> Google Firebase Authentication, Apple (Sign in with Apple).</li>
+</ul>
+
+<h2>3. Cloud save (with a linked account)</h2>
+<p>Once an account is linked, your game save is stored in the cloud. It is saved automatically when you leave the App, and you can also save manually with "Save now" in Settings.</p>
+<ul>
+  <li><strong>Data stored:</strong> game progress data (birds/eggs/coins/Dex/records, etc.) and a summary (app version, save timestamp, bird and egg counts, coins, breeder name and level, Dex count, tutorial step, device model).</li>
+  <li><strong>Storage location:</strong> Google Cloud Firestore (a document keyed to your own uid).</li>
+  <li><strong>Access:</strong> only your own uid can access it (enforced by security rules).</li>
+  <li><strong>No sensitive data collected:</strong> contacts, photos (a profile photo stays on your device), call records, etc. are never collected.</li>
+</ul>
+
+<h2>4. Ads (rewarded, optional)</h2>
+<p>The App only shows rewarded ads when you tap a reward button yourself. Ads never appear on screen unprompted.</p>
+<ul>
+  <li><strong>Ad provider:</strong> Google AdMob.</li>
+  <li><strong>Android:</strong> the Advertising ID (AD_ID) is used for ad delivery and frequency capping.</li>
+  <li><strong>iOS:</strong> the first time you choose to watch an ad, Apple's "Allow tracking" prompt asks for permission. The advertising identifier (IDFA) is used for personalized ads only if you allow it; if you decline, ads and rewards still work (non-personalized ads). You can change this anytime in iPhone Settings.</li>
+  <li><strong>EEA &amp; UK:</strong> Google's consent form asks for your consent before ads, and you can change it anytime under "Ad Privacy Settings" in the App's settings (iOS).</li>
+  <li><strong>Information AdMob may process:</strong> device and advertising identifiers, approximate location (based on IP), ad interactions, diagnostics and performance data. See Google's advertising policies: <a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></li>
+</ul>
+
+<h2>5. In-app purchases (coins)</h2>
+<p>Payments are processed by Google Play or the Apple App Store; the App never receives card numbers or other payment details.</p>
+<ul>
+  <li><strong>Purchase records we store:</strong> transaction identifier (purchase token / transaction ID), product ID, number of coins granted, time granted, and account identifier (uid).</li>
+  <li><strong>Purpose:</strong> confirming coin delivery, preventing double grants, revoking coins for refunded purchases, and handling payment disputes.</li>
+  <li><strong>Storage location:</strong> Google Cloud Firestore (under your uid). The App cannot modify or delete these records (so a refund cannot be hidden by deleting its record).</li>
+  <li><strong>Guest purchases (Android):</strong> if you buy without signing in, a random value created in your on-device game data (32 characters that cannot identify you) is sent with the Google Play purchase as its account tag. If that purchase is refunded, only the refund is recorded under this value, and the App takes back the coins from that purchase the next time it opens. This value is not used to identify you.</li>
+</ul>
+
+<h2>6. Permissions</h2>
+<ul>
+  <li><strong>Android:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> (cloud save / loading ads), <code>AD_ID</code> (rewarded ads), <code>SYSTEM_ALERT_WINDOW</code> (optional — the "Live on your screen" overlay companion; used only when you turn it on, and it never reads or analyzes other apps' screens), <code>POST_NOTIFICATIONS</code> (care reminders and overlay notifications), <code>FOREGROUND_SERVICE</code> · <code>FOREGROUND_SERVICE_SPECIAL_USE</code> (overlay), <code>RECEIVE_BOOT_COMPLETED</code> (restoring the overlay and care reminders you had on after the phone restarts). The optional cage wallpaper is used only when you pick it yourself in the device's wallpaper picker and needs no extra permission.</li>
+  <li><strong>iOS:</strong> notifications (care reminders such as an egg hatching, rest ending or hunger — scheduled on the device), Live Activities (the hatching countdown on the Lock Screen), tracking permission (section 4 — asked only when you watch an ad). A profile photo is picked without photo-library access — the App receives only the one photo you choose, and it stays on your device.</li>
+</ul>
+
+<h2>7. Account &amp; Data Deletion</h2>
+<p><strong>App:</strong> Parrot Breeder · <strong>Developer contact:</strong> pkhg3339@gmail.com</p>
+
+<p><strong>Method 1 — Delete directly in the app (immediate, no request needed)</strong></p>
+<ul>
+  <li><strong>Delete the account entirely:</strong> App → Settings → Account → <strong>"Delete account"</strong>. After you confirm it's you by signing in again with the method you used (Google or Apple), your cloud save and account are deleted immediately. For Sign in with Apple, the Apple sign-in token is revoked before deletion.</li>
+  <li><strong>Reset progress only (account kept):</strong> App → Settings → Account → "Start a new cage" (signed-in) or "Start fresh" (guest).</li>
+  <li><strong>Local data:</strong> uninstalling the app removes all game data stored on the device.</li>
+</ul>
+
+<p><strong>Method 2 — Request deletion by email</strong><br>
+Send an email to <a href="mailto:pkhg3339@gmail.com?subject=Parrot Breeder account deletion request">pkhg3339@gmail.com</a> including the following:</p>
+<ol>
+  <li>Put "Parrot Breeder account deletion request" in the subject line.</li>
+  <li>Include the email address of the account you signed in with (Google or Apple).</li>
+  <li>We will delete your account's (uid) cloud data within <strong>7 business days</strong> of confirming the request and reply to let you know it's done.</li>
+</ol>
+
+<p><strong>Data deleted:</strong> email address, display name, user identifier (uid), and all game progress data stored in the cloud (birds/eggs/coins/Dex/records, etc.).<br>
+<strong>Data retained:</strong> the <strong>purchase records</strong> in section 5 (transaction identifier, product ID, coins, time granted, uid) are kept after account deletion as transaction records — for refunds, payment disputes and the record-keeping required by Korea's Act on the Consumer Protection in Electronic Commerce (5 years). They are not used for anything else and are deleted after that period.<br>
+<strong>Local (on-device) data:</strong> separately from cloud deletion, any local data remaining on your device can be removed immediately by uninstalling the app or by using "Method 1" above.</p>
+
+<h2>8. Children</h2>
+<p>The App does not target any specific age group. Ads are rewarded-only and only ever shown when the user chooses to view one.</p>
+
+<h2>9. Third-party processors</h2>
+<ul>
+  <li>Google Firebase (Authentication, Firestore)</li>
+  <li>Google AdMob (rewarded ads), Google User Messaging Platform (ad consent)</li>
+  <li>Google Play Billing (Android), Apple App Store payments (iOS)</li>
+  <li>Apple (Sign in with Apple — iOS)</li>
+</ul>
+
+<h2>10. Changes</h2>
+<p>This policy may change over time; updates will be announced via the app or its store listing.</p>
+
+<h2>11. Contact</h2>
+<p>For privacy questions or deletion requests: <a href="mailto:pkhg3339@gmail.com">pkhg3339@gmail.com</a></p>
+
+</body>
+</html>
